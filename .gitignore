@@ -1,0 +1,5 @@
+build/
+__pycache__/
+.mplconfig/
+.DS_Store
+*.pyc
